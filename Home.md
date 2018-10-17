@@ -2,7 +2,8 @@ TODO Bernd:
 
 README: 
 
- -use mark down headings
+ - use mark down headings
+
 
 ubuntu: 
 
